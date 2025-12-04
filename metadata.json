@@ -1,0 +1,5 @@
+{
+  "name": "Prompts Hub Pro",
+  "description": "A cross-platform prompt library to organize, test, and share AI prompts. Features a built-in Gemini playground for instant testing.",
+  "requestFramePermissions": []
+}
